@@ -1,5 +1,7 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-[#FDFBF7] text-slate-800 antialiased;
   }
+}

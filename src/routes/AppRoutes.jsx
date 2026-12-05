@@ -1,0 +1,57 @@
+import { Routes, Route } from 'react-router-dom';
+
+function Placeholder({ title }) {
+  return (
+    <div className="min-h-screen flex items-center justify-center p-6">
+      <h1 className="text-2xl font-semibold text-slate-700">{title}</h1>
+    </div>
+  );
+}
+
+export default function AppRoutes() {
+  return (
+    <Routes>
+      {/* Home & System */}
+      <Route path="/" element={<Placeholder title="Dorm Deals — Home" />} />
+      <Route path="/profile" element={<Placeholder title="My Profile" />} />
+      <Route path="/restricted" element={<Placeholder title="Access Restricted" />} />
+
+      {/* Auth */}
+      <Route path="/welcome" element={<Placeholder title="Welcome" />} />
+      <Route path="/login" element={<Placeholder title="Login" />} />
+      <Route path="/register" element={<Placeholder title="Register" />} />
+      <Route path="/forgot-password" element={<Placeholder title="Forgot Password" />} />
+      <Route path="/verify-email" element={<Placeholder title="Verify Email" />} />
+      <Route path="/select-mode" element={<Placeholder title="Select Mode" />} />
+
+      {/* Buyer */}
+      <Route path="/buyer" element={<Placeholder title="Buyer Dashboard" />} />
+      <Route path="/products" element={<Placeholder title="All Products" />} />
+      <Route path="/categories" element={<Placeholder title="Categories" />} />
+      <Route path="/products/:id" element={<Placeholder title="Product Details" />} />
+      <Route path="/search" element={<Placeholder title="Search Results" />} />
+      <Route path="/cart" element={<Placeholder title="Cart" />} />
+      <Route path="/checkout" element={<Placeholder title="Checkout" />} />
+      <Route path="/my-orders" element={<Placeholder title="My Orders" />} />
+
+      {/* Seller */}
+      <Route path="/seller" element={<Placeholder title="Seller Dashboard" />} />
+      <Route path="/seller/add-product" element={<Placeholder title="Add Product" />} />
+      <Route path="/seller/edit-product/:id" element={<Placeholder title="Edit Product" />} />
+      <Route path="/seller/my-products" element={<Placeholder title="My Products" />} />
+      <Route path="/seller/orders" element={<Placeholder title="Manage Orders" />} />
+      <Route path="/seller/earnings" element={<Placeholder title="Earnings" />} />
+
+      {/* Rental */}
+      <Route path="/rentals" element={<Placeholder title="Rental Products" />} />
+      <Route path="/rentals/:id" element={<Placeholder title="Rental Details" />} />
+      <Route path="/rentals/request/:id" element={<Placeholder title="Rental Request" />} />
+      <Route path="/rentals/history" element={<Placeholder title="Rental History" />} />
+
+      {/* Customization */}
+      <Route path="/customize/:productId" element={<Placeholder title="Request Customization" />} />
+      <Route path="/customization-requests" element={<Placeholder title="Customization Requests" />} />
+      <Route path="/customization-requests/:id" element={<Placeholder title="Request Details" />} />
+    </Routes>
+  );
+}
