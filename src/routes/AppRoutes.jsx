@@ -1,9 +1,21 @@
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, Link } from 'react-router-dom';
+import RentalProducts from "../pages/rental/RentalProducts";
 
 function Placeholder({ title }) {
   return (
-    <div className="min-h-screen flex items-center justify-center p-6">
-      <h1 className="text-2xl font-semibold text-slate-700">{title}</h1>
+    <div className="min-h-screen flex flex-col items-center justify-center p-6">
+      <h1 className="text-2xl font-semibold text-slate-700 mb-6">
+        {title}
+      </h1>
+
+      {title.includes("Home") && (
+        <Link
+          to="/rentals"
+          className="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700"
+        >
+          Explore Rental Products
+        </Link>
+      )}
     </div>
   );
 }
@@ -43,7 +55,7 @@ export default function AppRoutes() {
       <Route path="/seller/earnings" element={<Placeholder title="Earnings" />} />
 
       {/* Rental */}
-      <Route path="/rentals" element={<Placeholder title="Rental Products" />} />
+      <Route path="/rentals" element={<RentalProducts />} />
       <Route path="/rentals/:id" element={<Placeholder title="Rental Details" />} />
       <Route path="/rentals/request/:id" element={<Placeholder title="Rental Request" />} />
       <Route path="/rentals/history" element={<Placeholder title="Rental History" />} />
