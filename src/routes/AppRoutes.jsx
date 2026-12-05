@@ -1,5 +1,5 @@
 import { Routes, Route } from 'react-router-dom';
-
+import SellerDashboard from '../pages/seller/SellerDashboard';
 function Placeholder({ title }) {
   return (
     <div className="min-h-screen flex items-center justify-center p-6">
@@ -35,7 +35,7 @@ export default function AppRoutes() {
       <Route path="/my-orders" element={<Placeholder title="My Orders" />} />
 
       {/* Seller */}
-      <Route path="/seller" element={<Placeholder title="Seller Dashboard" />} />
+      <Route path="/seller" element={<SellerDashboard />} />
       <Route path="/seller/add-product" element={<Placeholder title="Add Product" />} />
       <Route path="/seller/edit-product/:id" element={<Placeholder title="Edit Product" />} />
       <Route path="/seller/my-products" element={<Placeholder title="My Products" />} />
