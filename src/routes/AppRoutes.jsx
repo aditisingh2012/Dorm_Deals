@@ -1,6 +1,8 @@
 import { Routes, Route, Link } from 'react-router-dom';
 import RentalProducts from "../pages/rental/RentalProducts";
 import SellerDashboard from '../pages/seller/SellerDashboard';
+import BuyerDashboard from '../pages/buyer/BuyerDashboard';
+import Home from '../pages/Home';
 function Placeholder({ title }) {
   return (
     <div className="min-h-screen flex flex-col items-center justify-center p-6">
@@ -24,7 +26,7 @@ export default function AppRoutes() {
   return (
     <Routes>
       {/* Home & System */}
-      <Route path="/" element={<Placeholder title="Dorm Deals — Home" />} />
+      <Route path="/" element={<Home />} />
       <Route path="/profile" element={<Placeholder title="My Profile" />} />
       <Route path="/restricted" element={<Placeholder title="Access Restricted" />} />
 
@@ -37,7 +39,7 @@ export default function AppRoutes() {
       <Route path="/select-mode" element={<Placeholder title="Select Mode" />} />
 
       {/* Buyer */}
-      <Route path="/buyer" element={<Placeholder title="Buyer Dashboard" />} />
+      <Route path="/buyer" element={<BuyerDashboard />} />
       <Route path="/products" element={<Placeholder title="All Products" />} />
       <Route path="/categories" element={<Placeholder title="Categories" />} />
       <Route path="/products/:id" element={<Placeholder title="Product Details" />} />
